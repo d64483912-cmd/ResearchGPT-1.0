@@ -1,0 +1,20 @@
+{
+  "extends": "//",
+  "files": {
+    "includes": [
+      "src"
+    ]
+  },
+  "linter": {
+    "domains": {
+      "react": "recommended"
+    }
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "off"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+/* 📁 CSS imports MUST come first */
+@import "./styles/light-theme-colors.css";
+@import "./styles/typography.css";
+@import "./styles/containers.css";
+@import "./styles/utilities.css";
+@import "./styles/markdown-style.css";
+
+/* Tailwind CSS directives */
+@import "tailwindcss";
+@config "../../tailwind.config.cjs";
+
+:root {
+  --main-col-w: 1000px;
+}
+
+#root, body {
+  background: hsl(var(--background));
+}
